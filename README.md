@@ -1,88 +1,205 @@
-# Andova Pro — Android Remote Admin Tool for Parents
+<div align="center">
+  <img src="assets/hero/andova-pro-banner.jpg" alt="Andova Pro family device safety and Android device management" width="100%" />
+  <br /><br />
+  <img src="assets/hero/andova-pro-logo.png" alt="Andova Pro" width="120" />
+  <h1>Andova Pro — Android Family Device Management</h1>
+  <p><strong>One practical dashboard for family safety, location sharing, device recovery, and Android household management.</strong></p>
+  <p>
+    <a href="https://andova.online/">Website</a> ·
+    <a href="https://andova.online/pricing/">View pricing</a> ·
+    <a href="https://andova.online/download/">Download</a> ·
+    <a href="https://andova.online/support/">Support</a>
+  </p>
+</div>
 
-**Andova Pro is a family device safety and Android device management platform for parents and households.** It brings location sharing, device status, remote controls, recovery support, and multi-device management into one dashboard.
+## What is Andova Pro?
 
-If you are looking for an **Android parental controls app**, a **family location sharing app**, or a practical way to manage several Android devices, start here:
+Andova Pro is an **Android remote admin tool for parents** and families who want one clear place to manage the devices they own or are responsible for. It combines family location sharing, device status, recovery preparation, remote controls, supported file operations, and multi-device administration in one dashboard.
 
-**[Visit Andova Pro](https://andova.online/)** · **[See pricing](https://andova.online/pricing/)** · **[Download resources](https://andova.online/download/)**
+The experience is designed to be straightforward: connect an authorized device, open the dashboard, choose the controls that fit your family routine, and keep the setup transparent. Android permissions, device settings, manufacturer restrictions, and account controls affect which operations are available on a particular device.
 
-![Andova Pro dashboard](assets/dashboard.png)
+![Andova Pro dashboard overview](assets/dashboard/dashboard-overview.png)
 
-## What Andova Pro helps families do
+## Why families choose it
 
-Andova Pro is designed for transparent, permission-aware family device management. Parents can use one central dashboard to manage Android devices that belong to their household, keep location sharing organized, review device status, and prepare for recovery situations.
+Andova Pro is for households that want fewer disconnected tools and a more organized view of their Android devices. The included offer is presented as a **one-time payment with lifetime updates**, rather than an ongoing subscription pitch. See the [current pricing page](https://andova.online/pricing/) for the active offer and terms.
 
-| Family need | Andova Pro capability |
+## Features at a glance
+
+| Area | Included capability |
 | --- | --- |
-| Family location sharing | Live location tracking, route history, and a location trail timeline |
-| Android device management | Multi-device dashboard, real-time sync, device status, battery, connectivity, and system logs |
-| Family device safety | Notification and OTP monitoring, permission-aware setup, and household recovery workflows |
-| Remote device controls | Flash or sound triggers, camera snap, and other consent-based remote controls |
-| Files and photos | Gallery viewing, gallery download, file access, file download, and file upload |
-| Long-term value | Unlimited devices, lifetime updates, and a one-time payment model |
+| Devices | **Unlimited devices** for the included plan, subject to the current offer and supported setup |
+| Location | **Live location**, route history, and a location trail timeline |
+| Remote controls | Flash trigger, sound/alarm trigger, and other supported device actions |
+| Camera | Camera snap where permitted by Android permissions, device settings, and the authorized account |
+| Gallery | Gallery access and viewing with account controls and supported permissions |
+| Files | File access plus supported file download and upload operations |
+| Logs | System logs and notification logs for supported devices and authorized accounts |
+| Status | Battery, connectivity, device status, and synchronization monitoring |
+| Value | Lifetime updates for the included plan and a one-time payment offer |
 
-## Why people check out Andova Pro
+## Full feature details
 
-Most families do not want five disconnected apps for location, recovery, device status, and household setup. Andova Pro is built around a centralized dashboard and fast synchronization so parents can see the tools they need in one place.
+### Unlimited devices
 
-There is no subscription pitch in the core offer: Andova Pro is presented with a **one-time payment** and **lifetime updates**. Review the current offer on the [pricing page](https://andova.online/pricing/) before making a purchase.
+Manage the Android devices that belong to your household or that you are authorized to administer from one central account. The current offer is designed around **unlimited devices**, so families can avoid rebuilding their setup every time another approved device is added.
 
-The product is designed for transparent, permission-aware family device management—not covert access or permission bypassing. Use it only with the knowledge, permission, and lawful authority appropriate for the devices and people involved. Android permissions, device settings, and manufacturer policies can affect what is available on a particular phone.
+### Live location: route and trail
 
-## Explore the main features
+Use live location sharing for practical family coordination, travel check-ins, school pickup, and device recovery preparation. Andova Pro can present route and trail context where the Android device grants the required location access and background operation remains available.
 
-- [Live location tracking](https://andova.online/live-location-tracking/)
-- [Family location sharing](https://andova.online/family-location-sharing/)
-- [Route history](https://andova.online/route-history/)
-- [Remote device controls](https://andova.online/remote-device-controls/)
-- [Camera snap](https://andova.online/camera-snap/)
-- [Gallery access](https://andova.online/gallery-access/)
-- [File access](https://andova.online/file-access/)
-- [Device status monitoring](https://andova.online/device-status-monitoring/)
-- [Notification monitoring](https://andova.online/notification-monitoring/)
-- [Android device management](https://andova.online/android-device-management/)
-- [Family device security](https://andova.online/family-device-security/)
-- [Lifetime updates](https://andova.online/lifetime-updates/)
-- [One-time payment](https://andova.online/one-time-payment/)
+### Remote controls: flash, sound, and more
 
-## A simple family setup flow
+Use supported remote actions such as a **flash trigger** or **sound/alarm trigger** when you need to identify or locate an authorized household device. Additional controls depend on Android version, device manufacturer, connectivity, account permissions, and the specific setup.
 
-1. **Review the product and permissions.** Start with the [security page](https://andova.online/security/) and decide which household devices should be connected.
-2. **Install and connect with consent.** Use the [download area](https://andova.online/download/) and follow the device-specific setup guidance.
-3. **Choose the useful controls.** Begin with location sharing, device status, battery, and connectivity before enabling additional features.
-4. **Create a family routine.** Agree who can access the dashboard, when location sharing is useful, and how remote controls should be used.
-5. **Get help when needed.** The [support center](https://andova.online/support/) and [resource guides](https://andova.online/resources/) cover practical Android setup topics.
+### Camera snap, where permitted by Android
 
-![Family device setup](assets/setup.jpg)
+Camera snap is available only where Android permissions, device settings, account controls, connectivity, and the authorized setup allow it. Andova Pro does not promise access that Android or the device owner has not permitted.
 
-## Read practical guides
+### Gallery access with account controls
 
-The Andova resource center covers real setup questions instead of vague product claims:
+Review supported gallery content through the authorized account and device setup. Gallery access and viewing depend on Android permissions, app configuration, device availability, and account controls. Use the feature only for devices and people for whom you have the appropriate permission and authority.
 
-- [Android parental controls setup](https://andova.online/resources/android-parental-controls-setup/)
-- [Best family tracking app for Android](https://andova.online/resources/best-family-tracking-app-android/)
-- [Family location sharing app guide](https://andova.online/resources/family-location-sharing-app-guide/)
-- [Android device management software guide](https://andova.online/resources/android-device-management-software-guide/)
-- [Android family safety app guide](https://andova.online/resources/android-family-safety-app-guide/)
-- [Lost Android phone family recovery](https://andova.online/resources/lost-android-phone-family-recovery/)
+### File access for supported operations
 
-## Current product links
+Access supported device files and use available download or upload operations where the Android device, account, permissions, storage configuration, and network connection allow it. Supported operations can vary by Android release and manufacturer behavior.
 
-| Action | Link |
+### System and notification logs
+
+Use system and notification logs to understand device activity and troubleshoot family-device issues on supported, authorized setups. Log availability depends on Android permissions, operating-system policies, notification access, and the account configuration.
+
+### Device status monitoring
+
+Keep an eye on the signals that matter in a household routine: battery level, connectivity, device availability, synchronization state, and supported status information. This helps families notice when a device is offline, low on battery, or needs attention.
+
+### Lifetime updates and one-time payment
+
+The included plan highlights **lifetime updates** and a **one-time payment**. Because product offers can change, review the [live pricing page](https://andova.online/pricing/) before purchasing. No repository page should be treated as a substitute for the current terms shown on the website.
+
+## A-to-Z setup: from first visit to daily use
+
+### A — Assess your household setup
+
+Decide which Android devices you own or are authorized to manage, who should access the dashboard, and which features your family actually needs.
+
+### B — Browse the product information
+
+Read the [Andova Pro website](https://andova.online/) and review the [security information](https://andova.online/security/) before connecting anything.
+
+### C — Check Android compatibility
+
+Confirm that the device is Android-based, online, charged, and able to grant the permissions required for the features you want to use. Device and manufacturer behavior can differ.
+
+### D — Download the available components
+
+Use the official [download area](https://andova.online/download/) rather than unofficial mirrors or modified packages.
+
+### E — Establish account ownership
+
+Use the authorized account and keep access limited to the adults or administrators who should manage the household devices.
+
+### F — Follow the device setup flow
+
+Install and connect the supported component according to the current website instructions. Do not skip permission explanations or security prompts.
+
+### G — Grant only useful permissions
+
+Enable location, notifications, camera, storage, or other permissions only when they are needed for an intended feature and appropriate for the device setup.
+
+### H — Have a family conversation
+
+Explain what is shared, who can see it, when location sharing is useful, and how remote controls should be used. Clear expectations make the setup safer and easier to maintain.
+
+### I — Inspect the dashboard
+
+Open the dashboard and confirm that the authorized device appears with a recent connection or synchronization state.
+
+### J — Join the first device to a routine
+
+Start with a simple routine such as checking battery, connectivity, and location before adding more controls.
+
+### K — Keep recovery details safe
+
+Store account recovery information privately. Never publish passwords, recovery codes, IMEI values, or sensitive device identifiers in GitHub issues or documentation.
+
+### L — Locate the device view
+
+Use the location section for live location, route context, and trail information where permissions and connectivity support it.
+
+### M — Monitor device status
+
+Review battery, connectivity, synchronization, and supported status signals so a low-power or offline device does not surprise the family.
+
+### N — Notice notification and system logs
+
+Use supported logs for troubleshooting and household administration. Respect the account controls and privacy expectations agreed for the device.
+
+### O — Operate remote controls carefully
+
+Test flash, sound/alarm, and other supported controls on an authorized device before relying on them in a recovery situation.
+
+### P — Preview camera and gallery permissions
+
+If your setup requires camera snap or gallery access, verify the Android permission state and account controls first. These features are not universal across every Android device.
+
+### Q — Query the support resources
+
+Read the [resource center](https://andova.online/resources/) and [support center](https://andova.online/support/) when a setting behaves differently on your phone.
+
+### R — Review route and trail history
+
+Use route history and trail context for family coordination or recovery preparation, not for hidden or unauthorized access.
+
+### S — Secure your account
+
+Use a strong password, protect recovery methods, and avoid sharing dashboard access more widely than necessary.
+
+### T — Test synchronization
+
+Check the device on Wi-Fi and mobile data where appropriate. Battery saver and manufacturer background restrictions can affect update timing.
+
+### U — Use file operations responsibly
+
+Only access, download, or upload files through supported operations on devices and accounts for which you have permission.
+
+### V — Verify the included offer
+
+Check the [pricing page](https://andova.online/pricing/) for the current one-time payment, included features, and lifetime-update terms.
+
+### W — Watch for Android changes
+
+Android releases and manufacturer updates can change permission behavior, background activity, notifications, storage, and camera access.
+
+### X — eXamine the security guidance
+
+Review the [security page](https://andova.online/security/) and keep the device and account protected with normal Android security practices.
+
+### Y — Yearly review
+
+At least once a year, remove old devices, review who has access, update recovery details, and confirm that the family agreement still reflects how the tools are used.
+
+### Z — Zero hidden access
+
+Andova Pro is intended for transparent family device management. Do not use it to bypass permission, access someone else’s device secretly, or monitor people without appropriate knowledge and authority.
+
+## Screenshots and product views
+
+| View | What it helps explain |
 | --- | --- |
-| Learn what Andova Pro does | [andova.online](https://andova.online/) |
-| Compare the full feature set | [Features](https://andova.online/features/) |
-| Review the one-time offer | [Pricing](https://andova.online/pricing/) |
-| Download the available resources | [Download](https://andova.online/download/) |
-| Read setup and safety guides | [Resources](https://andova.online/resources/) |
-| Ask for help | [Support](https://andova.online/support/) |
+| ![Device management dashboard](assets/dashboard/device-management-dashboard.png) | Device administration and supported controls |
+| ![Location dashboard](assets/dashboard/location-dashboard.png) | Location and dashboard context |
+| ![Mobile dashboard](assets/mobile/mobile-dashboard.webp) | Mobile-friendly family management |
 
-## Keywords and topics
+## Get started
 
-This repository uses practical terms that describe the product and the problems it solves: Android parental controls, family safety app, family location sharing, live location tracking, Android device management, remote device management for parents, Android security, lost device recovery, multi-device management, family connectivity, device status monitoring, route history, and one-time payment software.
+1. Read the [website overview](https://andova.online/).
+2. Review the [security information](https://andova.online/security/).
+3. Check the [download page](https://andova.online/download/).
+4. Review the [current one-time pricing offer](https://andova.online/pricing/).
+5. Contact [support](https://andova.online/support/) if you need help with an authorized setup.
 
-## Questions and support
+## Support and contact
 
-For product questions, use the [Andova support page](https://andova.online/support/). For responsible-use and privacy details, review the [security information](https://andova.online/security/) and the [legal pages](https://andova.online/legal/privacy.html).
+For product questions, visit [andova.online/support/](https://andova.online/support/), email [team@andova.online](mailto:team@andova.online), or contact the team through [Telegram](https://t.me/jrram3000).
 
-Andova Pro is commercial software. This repository is a product and discovery page, not an open-source license grant for the Andova Pro application or its services.
+> Andova Pro is commercial software. This repository is a customer information and discovery page, not an open-source license grant for the Andova Pro application or its services.
